@@ -9,7 +9,20 @@
     "geom:bbox":"44.61667,-18.66667,44.61667,-18.66667",
     "geom:latitude":-18.66667,
     "geom:longitude":44.61667,
+    "gn:admin1_code":"44",
+    "gn:admin2_code":"44420",
+    "gn:asciiname":"Antsalova",
+    "gn:country_code":"MG",
+    "gn:dem":86,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":1069579,
+    "gn:latitude":-18.66667,
+    "gn:longitude":44.61667,
+    "gn:modification_date":"2024-10-29",
+    "gn:name":"Antsalova",
     "gn:population":58280,
+    "gn:timezone":"Indian/Antananarivo",
     "iso:country":"MG",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 421199279 (Antsalova), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1069579: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1069579"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895041492,
-    "wof:lastmodified":1795735155,
+    "wof:lastmodified":1795932877,
     "wof:name":"Antsalova",
     "wof:parent_id":421199279,
     "wof:placetype":"locality",

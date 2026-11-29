@@ -9,7 +9,20 @@
     "geom:bbox":"46.88333,-22.48333,46.88333,-22.48333",
     "geom:latitude":-22.48333,
     "geom:longitude":46.88333,
+    "gn:admin1_code":"24",
+    "gn:admin2_code":"24218",
+    "gn:asciiname":"Ivohibe",
+    "gn:country_code":"MG",
+    "gn:dem":643,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":1063835,
+    "gn:latitude":-22.48333,
+    "gn:longitude":46.88333,
+    "gn:modification_date":"2026-02-16",
+    "gn:name":"Ivohibe",
     "gn:population":22290,
+    "gn:timezone":"Indian/Antananarivo",
     "iso:country":"MG",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 421201529 (Ivohibe), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1063835: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1063835"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895041487,
-    "wof:lastmodified":1795735155,
+    "wof:lastmodified":1795932877,
     "wof:name":"Ivohibe",
     "wof:parent_id":421201529,
     "wof:placetype":"locality",

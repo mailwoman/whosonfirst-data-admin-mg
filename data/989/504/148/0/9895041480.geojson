@@ -9,7 +9,20 @@
     "geom:bbox":"48.97791,-19.33018,48.97791,-19.33018",
     "geom:latitude":-19.33018,
     "geom:longitude":48.97791,
+    "gn:admin1_code":"31",
+    "gn:admin2_code":"31307",
+    "gn:asciiname":"Vatomandry",
+    "gn:country_code":"MG",
+    "gn:dem":5,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":1054257,
+    "gn:latitude":-19.33018,
+    "gn:longitude":48.97791,
+    "gn:modification_date":"2023-12-21",
+    "gn:name":"Vatomandry",
     "gn:population":16771,
+    "gn:timezone":"Indian/Antananarivo",
     "iso:country":"MG",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 421184617 (Vatomandry), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1054257: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1054257"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895041480,
-    "wof:lastmodified":1795735155,
+    "wof:lastmodified":1795932877,
     "wof:name":"Vatomandry",
     "wof:parent_id":421184617,
     "wof:placetype":"locality",

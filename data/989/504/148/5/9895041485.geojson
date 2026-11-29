@@ -9,7 +9,20 @@
     "geom:bbox":"47.647,-16.092,47.647,-16.092",
     "geom:latitude":-16.092,
     "geom:longitude":47.647,
+    "gn:admin1_code":"42",
+    "gn:admin2_code":"42423",
+    "gn:asciiname":"Mampikony",
+    "gn:country_code":"MG",
+    "gn:dem":64,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":1061700,
+    "gn:latitude":-16.092,
+    "gn:longitude":47.647,
+    "gn:modification_date":"2023-12-21",
+    "gn:name":"Mampikony",
     "gn:population":30282,
+    "gn:timezone":"Indian/Antananarivo",
     "iso:country":"MG",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 1108801173 (Mampikony), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1061700: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1061700"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895041485,
-    "wof:lastmodified":1795735155,
+    "wof:lastmodified":1795932877,
     "wof:name":"Mampikony",
     "wof:parent_id":1108801173,
     "wof:placetype":"locality",

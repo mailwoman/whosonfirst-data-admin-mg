@@ -9,7 +9,19 @@
     "geom:bbox":"47.333143,-21.723645,48.618752,-20.212379",
     "geom:latitude":-20.984803,
     "geom:longitude":47.984948,
+    "gn:admin1_code":"27",
+    "gn:asciiname":"Vatovavy Region",
+    "gn:country_code":"MG",
+    "gn:dem":541,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM1",
+    "gn:geonameid":12494968,
+    "gn:latitude":-20.78219,
+    "gn:longitude":48.00162,
+    "gn:modification_date":"2022-09-30",
+    "gn:name":"Vatovavy Region",
     "gn:population":705675,
+    "gn:timezone":"Indian/Antananarivo",
     "iso:country":"MG",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The union of the Who's On First county records Ifanadiana (421197047), Mananjary (1108801181), Nosy-Varika (1108801199). Each district record is assigned to the region that GeoNames files the populated places inside its boundary under, counted on 2026-11-28. For each of the 6 records, at least 98 percent of those places are under one region.",
             "property":"geometry"
+        },
+        {
+            "citation":"GeoNames row 12494968: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12494968"
         }
     ],
     "mz:is_current":1,
@@ -59,7 +76,7 @@
         }
     ],
     "wof:id":9895094840,
-    "wof:lastmodified":1795841685,
+    "wof:lastmodified":1795932877,
     "wof:name":"Vatovavy",
     "wof:parent_id":85632223,
     "wof:placetype":"region",

@@ -9,7 +9,20 @@
     "geom:bbox":"47.75,-14.63333,47.75,-14.63333",
     "geom:latitude":-14.63333,
     "geom:longitude":47.75,
+    "gn:admin1_code":"42",
+    "gn:admin2_code":"42411",
+    "gn:asciiname":"Analalava",
+    "gn:country_code":"MG",
+    "gn:dem":20,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":1077222,
+    "gn:latitude":-14.63333,
+    "gn:longitude":47.75,
+    "gn:modification_date":"2025-09-25",
+    "gn:name":"Analalava",
     "gn:population":10349,
+    "gn:timezone":"Indian/Antananarivo",
     "iso:country":"MG",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 1108801093 (Analalava), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1077222: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1077222"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895041494,
-    "wof:lastmodified":1795735155,
+    "wof:lastmodified":1795932877,
     "wof:name":"Analalava",
     "wof:parent_id":1108801093,
     "wof:placetype":"locality",

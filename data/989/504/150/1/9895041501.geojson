@@ -9,6 +9,19 @@
     "geom:bbox":"49.28941,-18.48892,49.28941,-18.48892",
     "geom:latitude":-18.48892,
     "geom:longitude":49.28941,
+    "gn:admin1_code":"31",
+    "gn:admin2_code":"31306",
+    "gn:asciiname":"Akanin'ny Nofy",
+    "gn:country_code":"MG",
+    "gn:dem":24,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11979381,
+    "gn:latitude":-18.48892,
+    "gn:longitude":49.28941,
+    "gn:modification_date":"2018-11-28",
+    "gn:name":"Akanin'ny Nofy",
+    "gn:timezone":"Indian/Antananarivo",
     "iso:country":"MG",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108801145 (Brickaville), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11979381: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11979381"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895041501,
-    "wof:lastmodified":1795735155,
+    "wof:lastmodified":1795932877,
     "wof:name":"Akanin'ny Nofy",
     "wof:parent_id":1108801145,
     "wof:placetype":"locality",
