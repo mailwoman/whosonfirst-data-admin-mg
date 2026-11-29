@@ -9,6 +9,19 @@
     "geom:bbox":"46.28333,-19.56667,46.28333,-19.56667",
     "geom:latitude":-19.56667,
     "geom:longitude":46.28333,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"12120",
+    "gn:asciiname":"Mandoto",
+    "gn:country_code":"MG",
+    "gn:dem":795,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":1061078,
+    "gn:latitude":-19.56667,
+    "gn:longitude":46.28333,
+    "gn:modification_date":"2018-09-10",
+    "gn:name":"Mandoto",
+    "gn:timezone":"Indian/Antananarivo",
     "iso:country":"MG",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108801183 (Mandoto), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1061078: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1061078"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895041484,
-    "wof:lastmodified":1795735155,
+    "wof:lastmodified":1795932877,
     "wof:name":"Mandoto",
     "wof:parent_id":1108801183,
     "wof:placetype":"locality",

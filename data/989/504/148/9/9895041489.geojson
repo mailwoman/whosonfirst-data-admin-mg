@@ -9,6 +9,19 @@
     "geom:bbox":"47.43333,-20.43333,47.43333,-20.43333",
     "geom:latitude":-20.43333,
     "geom:longitude":47.43333,
+    "gn:admin1_code":"22",
+    "gn:admin2_code":"22204",
+    "gn:asciiname":"Fandriana",
+    "gn:country_code":"MG",
+    "gn:dem":1393,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":1065221,
+    "gn:latitude":-20.43333,
+    "gn:longitude":47.43333,
+    "gn:modification_date":"2018-09-10",
+    "gn:name":"Fandriana",
+    "gn:timezone":"Indian/Antananarivo",
     "iso:country":"MG",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421171215 (Fandriana), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1065221: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1065221"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895041489,
-    "wof:lastmodified":1795735155,
+    "wof:lastmodified":1795932877,
     "wof:name":"Fandriana",
     "wof:parent_id":421171215,
     "wof:placetype":"locality",

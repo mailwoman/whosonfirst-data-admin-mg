@@ -9,6 +9,19 @@
     "geom:bbox":"44.91667,-17.81667,44.91667,-17.81667",
     "geom:latitude":-17.81667,
     "geom:longitude":44.91667,
+    "gn:admin1_code":"44",
+    "gn:admin2_code":"44422",
+    "gn:asciiname":"Morafenobe",
+    "gn:country_code":"MG",
+    "gn:dem":213,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":1058563,
+    "gn:latitude":-17.81667,
+    "gn:longitude":44.91667,
+    "gn:modification_date":"2018-09-10",
+    "gn:name":"Morafenobe",
+    "gn:timezone":"Indian/Antananarivo",
     "iso:country":"MG",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108801195 (Morafenobe), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1058563: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1058563"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895041482,
-    "wof:lastmodified":1795735155,
+    "wof:lastmodified":1795932877,
     "wof:name":"Morafenobe",
     "wof:parent_id":1108801195,
     "wof:placetype":"locality",

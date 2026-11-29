@@ -9,6 +9,19 @@
     "geom:bbox":"47.59016,-19.18785,47.59016,-19.18785",
     "geom:latitude":-19.18785,
     "geom:longitude":47.59016,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"11115",
+    "gn:asciiname":"Andramasina",
+    "gn:country_code":"MG",
+    "gn:dem":1360,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLA2",
+    "gn:geonameid":1075592,
+    "gn:latitude":-19.18785,
+    "gn:longitude":47.59016,
+    "gn:modification_date":"2023-06-28",
+    "gn:name":"Andramasina",
+    "gn:timezone":"Indian/Antananarivo",
     "iso:country":"MG",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108801099 (Andramasina), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1075592: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1075592"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895041493,
-    "wof:lastmodified":1795735155,
+    "wof:lastmodified":1795932877,
     "wof:name":"Andramasina",
     "wof:parent_id":1108801099,
     "wof:placetype":"locality",

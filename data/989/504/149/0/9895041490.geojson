@@ -9,7 +9,20 @@
     "geom:bbox":"46.08333,-23.26667,46.08333,-23.26667",
     "geom:latitude":-23.26667,
     "geom:longitude":46.08333,
+    "gn:admin1_code":"53",
+    "gn:admin2_code":"53517",
+    "gn:asciiname":"Betroka",
+    "gn:country_code":"MG",
+    "gn:dem":795,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":1066248,
+    "gn:latitude":-23.26667,
+    "gn:longitude":46.08333,
+    "gn:modification_date":"2023-12-21",
+    "gn:name":"Betroka",
     "gn:population":18350,
+    "gn:timezone":"Indian/Antananarivo",
     "iso:country":"MG",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 421175089 (Betroka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1066248: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1066248"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895041490,
-    "wof:lastmodified":1795735155,
+    "wof:lastmodified":1795932877,
     "wof:name":"Betroka",
     "wof:parent_id":421175089,
     "wof:placetype":"locality",

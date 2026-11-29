@@ -9,6 +9,19 @@
     "geom:bbox":"47.18624,-21.54351,47.18624,-21.54351",
     "geom:latitude":-21.54351,
     "geom:longitude":47.18624,
+    "gn:admin1_code":"21",
+    "gn:admin2_code":"21220",
+    "gn:asciiname":"Ampatora",
+    "gn:country_code":"MG",
+    "gn:dem":1112,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11747628,
+    "gn:latitude":-21.54351,
+    "gn:longitude":47.18624,
+    "gn:modification_date":"2018-09-10",
+    "gn:name":"Ampatora",
+    "gn:timezone":"Indian/Antananarivo",
     "iso:country":"MG",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108801159 (Lalangina), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11747628: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11747628"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895041498,
-    "wof:lastmodified":1795735155,
+    "wof:lastmodified":1795932877,
     "wof:name":"Ampatora",
     "wof:parent_id":1108801159,
     "wof:placetype":"locality",

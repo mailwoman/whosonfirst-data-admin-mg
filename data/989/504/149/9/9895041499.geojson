@@ -9,6 +9,19 @@
     "geom:bbox":"47.13916,-21.49552,47.13916,-21.49552",
     "geom:latitude":-21.49552,
     "geom:longitude":47.13916,
+    "gn:admin1_code":"21",
+    "gn:admin2_code":"21220",
+    "gn:asciiname":"Sahamena",
+    "gn:country_code":"MG",
+    "gn:dem":1174,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11747629,
+    "gn:latitude":-21.49552,
+    "gn:longitude":47.13916,
+    "gn:modification_date":"2018-09-10",
+    "gn:name":"Sahamena",
+    "gn:timezone":"Indian/Antananarivo",
     "iso:country":"MG",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108801159 (Lalangina), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11747629: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11747629"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895041499,
-    "wof:lastmodified":1795735155,
+    "wof:lastmodified":1795932877,
     "wof:name":"Sahamena",
     "wof:parent_id":1108801159,
     "wof:placetype":"locality",

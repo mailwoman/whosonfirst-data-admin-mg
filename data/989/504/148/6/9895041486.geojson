@@ -9,6 +9,19 @@
     "geom:bbox":"46.1,-17.48333,46.1,-17.48333",
     "geom:latitude":-17.48333,
     "geom:longitude":46.1,
+    "gn:admin1_code":"43",
+    "gn:admin2_code":"43416",
+    "gn:asciiname":"Kandreho",
+    "gn:country_code":"MG",
+    "gn:dem":221,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":1063674,
+    "gn:latitude":-17.48333,
+    "gn:longitude":46.1,
+    "gn:modification_date":"2018-09-10",
+    "gn:name":"Kandreho",
+    "gn:timezone":"Indian/Antananarivo",
     "iso:country":"MG",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108801157 (Kandreho), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1063674: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1063674"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895041486,
-    "wof:lastmodified":1795735155,
+    "wof:lastmodified":1795932877,
     "wof:name":"Kandreho",
     "wof:parent_id":1108801157,
     "wof:placetype":"locality",
